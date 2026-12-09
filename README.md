@@ -1,4 +1,4 @@
-##Desafio: Simulando um Ataque de Brute Force de Senhas com Medusa e Kali Linux.##
+Desafio: Simulando um Ataque de Brute Force de Senhas com Medusa e Kali Linux.
 
 Primeira Etapa:
 Realizei a preparação do ambiente para desafio instalando o Virtual Box no meu computador em seguida criando duas VMs. Uma para Kali Linux e outra para Metasploitable 2, que será nosso host onde realizaremos as simulações de ataques do desafio.
